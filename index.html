@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Privacy Policy — Image Inspector SEO</title>
+<style>
+  :root{
+    --ink:#14181d; --muted:#5b6470; --line:#e3e6ea; --accent:#1a56db; --bg:#fff;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; padding:48px 20px 80px; background:var(--bg); color:var(--ink);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  }
+  main{max-width:680px; margin:0 auto}
+  .eyebrow{
+    display:inline-block; font-size:12px; font-weight:700; letter-spacing:.06em;
+    text-transform:uppercase; color:var(--accent); margin-bottom:10px;
+  }
+  h1{font-size:28px; line-height:1.25; margin:0 0 6px; letter-spacing:-0.01em}
+  .updated{color:var(--muted); font-size:14px; margin:0 0 36px}
+  h2{font-size:17px; margin:34px 0 10px; padding-top:2px}
+  p{margin:0 0 14px; color:#2a3038}
+  ul{margin:0 0 14px; padding-left:20px; color:#2a3038}
+  li{margin:0 0 8px}
+  code{
+    background:#f3f5f7; border:1px solid var(--line); border-radius:4px;
+    padding:1px 5px; font-size:0.92em; font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+  }
+  a{color:var(--accent); text-decoration:none}
+  a:hover{text-decoration:underline}
+  hr{border:0; border-top:1px solid var(--line); margin:40px 0}
+  footer{color:var(--muted); font-size:13px}
+  .card{
+    border:1px solid var(--line); border-radius:10px; padding:16px 18px; margin:0 0 14px;
+    background:#f9fafb;
+  }
+  .card b{display:block; font-size:13px; margin-bottom:2px}
+  .card span{color:var(--muted); font-size:13.5px}
+</style>
+</head>
+<body>
+<main>
+  <span class="eyebrow">Chrome Extension</span>
+  <h1>Privacy Policy — Image Inspector SEO</h1>
+  <p class="updated">Last updated: 16 July 2026</p>
+
+  <p>Image Inspector SEO is a Chrome extension built by Faiz Azizan
+  (<a href="https://drfaizazizan.com" target="_blank" rel="noopener noreferrer">drfaizazizan.com</a>)
+  for auditing image SEO/performance issues on web pages. This policy explains exactly what the
+  extension does — and does not do — with data.</p>
+
+  <div class="card">
+    <b>Short version</b>
+    <span>No data is collected, stored, or sold. Everything runs in your browser. The only
+    outbound requests are to the image URLs already on the page you scan, and to Google Lens
+    if you explicitly right-click and choose that option.</span>
+  </div>
+
+  <h2>1. What the extension does</h2>
+  <p>When you click <b>Scan page</b>, the extension reads the images (<code>&lt;img&gt;</code>
+  elements, CSS <code>background-image</code>, inline <code>&lt;svg&gt;</code>) on the currently
+  active browser tab and displays SEO/performance details about them &mdash; alt text,
+  dimensions, file size, format, and related flags &mdash; inside a Chrome side panel that only
+  you can see.</p>
+
+  <h2>2. Data collection</h2>
+  <p>The extension does not collect, store, transmit, or sell any personal data, browsing
+  history, or page content to the developer or to any third party. There is no analytics,
+  tracking, or telemetry code in this extension.</p>
+
+  <h2>3. Network requests the extension makes</h2>
+  <p>The extension makes exactly two kinds of outbound network requests, both a direct
+  consequence of actions you take:</p>
+  <ul>
+    <li><b>Image size lookup.</b> When the browser's built-in Performance API cannot report a
+    file size for a cross-origin image (common for CDN-hosted images without a
+    <code>Timing-Allow-Origin</code> header), the extension sends a HEAD (or, if unsupported,
+    GET) request directly to that image's own URL to read its file size. This request goes only
+    to the host that already served the image to your browser as part of loading the page
+    &mdash; never to the developer's servers or any third party. The response (byte size,
+    content type) is used only to render figures inside your own side panel and is not stored or
+    sent anywhere else.</li>
+    <li><b>Reverse image search.</b> If you right-click an image and choose
+    <i>"Search with Google Images (SEO)"</i>, the extension opens a new tab pointed at
+    <code>lens.google.com/uploadbyurl</code> with that image's URL. This only happens on your
+    explicit click. Google's own privacy policy governs that page.</li>
+  </ul>
+
+  <h2>4. Local storage</h2>
+  <p>The extension does not use <code>chrome.storage</code> or any persistent storage. Scan
+  results exist only in the side panel's memory for the current session and are cleared when the
+  panel closes or a new scan is run.</p>
+
+  <h2>5. Permissions</h2>
+  <ul>
+    <li><code>sidePanel</code> &mdash; to display the audit results interface.</li>
+    <li><code>activeTab</code> &mdash; to run a scan only on the tab you're currently viewing,
+    only when you click Scan.</li>
+    <li><code>scripting</code> &mdash; to inject the page-reading script when you click Scan.</li>
+    <li><code>contextMenus</code> &mdash; to add the right-click "Search with Google Images
+    (SEO)" menu item.</li>
+    <li><code>host_permissions</code> (<code>&lt;all_urls&gt;</code>) &mdash; to allow the
+    extension to function on any site you choose to audit, and to enable the image-size
+    HEAD/GET request described in section 3 above.</li>
+  </ul>
+
+  <h2>6. Changes to this policy</h2>
+  <p>If this policy changes, the "Last updated" date above will change and the new version will
+  be posted at this same URL.</p>
+
+  <h2>7. Contact</h2>
+  <p>Faiz Azizan &mdash; <a href="https://drfaizazizan.com" target="_blank" rel="noopener noreferrer">drfaizazizan.com</a></p>
+
+  <hr />
+  <footer>Image Inspector SEO · Built by Faiz Azizan</footer>
+</main>
+</body>
+</html>
